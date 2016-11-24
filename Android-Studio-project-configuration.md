@@ -28,5 +28,3 @@ Your first need to specify the dependency on the Ubudu SDK:
   to see the most recent version available.
   
 3) That's it. Click on the "Sync Project with Gradle Files" button, and select "Rebuild Project" in the Build menu, and it should download the Ubudu SDK and its dependencies, and compile them with your application.
-
-<b>To find out how to configure an Eclipse project please see [UbuduSDK/eclipse/README.md](UbuduSDK/eclipse/README.md)</b>
