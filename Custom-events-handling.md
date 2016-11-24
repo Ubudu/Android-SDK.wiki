@@ -2,11 +2,11 @@ It is possible for the developer to implement a custom event handling. One might
 
 To turn on custom event handling the following methods can to be called:
 
-	mBeaconManager.setEnableAutomaticUserNotificationSending(false);
+	mBeaconManager.setEnableAutomaticUserNotificationSending(false)
 
 or
 
-	mGeofenceManager.setEnableAutomaticUserNotificationSending(false);
+	mGeofenceManager.setEnableAutomaticUserNotificationSending(false)
 
 This will block automatic SDK notifications like status bar notifications when app is in the background or performing the action immediately when the app is in the foreground.
 
@@ -33,11 +33,11 @@ When `true` is returned then SDK will call `void notifyUserForEvent(UbuduEvent e
 
 When event actions should be eventually performed one of the following methods has to be to called:
 
-	- `com.ubudu.sdk.UbuduAreaManager#executeActionsForEvent(UbuduEvent event)`
+	com.ubudu.sdk.UbuduAreaManager#executeActionsForEvent(UbuduEvent event)
 	
 or
 	
-	- `com.ubudu.sdk.UbuduAreaManager#actionsCustomExecutedForEvent(UbuduEvent event)`.
+	com.ubudu.sdk.UbuduAreaManager#actionsCustomExecutedForEvent(UbuduEvent event)
 	
 The first method will immediately execute the actions (e.g. pop the default WebView with the web page pointed by the web url of the event's rule) and post proper statistic log to the back office (manager platform). The second method will not execute actions but just post proper statistics logs assuming presenting the actions to the user were handled on the app's side.
 
@@ -47,10 +47,22 @@ If there is a need to delay notifying to the user about event (e.g. wait for the
 	
 This delegate interface provides an additional method:
 
-	/**
+    /**
      * @param event    event
      * @param callback callback object to notify the SDK that the user should be notified about the event.
      */
     void shouldNotifyUserForEvent(UbuduEvent event, UbuduAreaDelegateNotifyUserForEventCallback callback);
 
-When user implements the `UbuduDelayedCustomEventHandlingAreaDelegate` instead of the default `UbuduAreaDelegate` the SDK will always call `void shouldNotifyUserForEvent(UbuduEvent event, UbuduAreaDelegateNotifyUserForEventCallback callback);` before calling `void notifyUserForEvent(UbuduEvent event)` which will happen only after calling the `UbuduAreaDelegateNotifyUserForEventCallback callback#shouldNotifyUser(boolean shouldNotify);` callback method.
+When user implements the `UbuduDelayedCustomEventHandlingAreaDelegate` instead of the default `UbuduAreaDelegate` the SDK will always call 
+
+    void shouldNotifyUserForEvent(UbuduEvent event, UbuduAreaDelegateNotifyUserForEventCallback callback) 
+
+before calling 
+
+    void notifyUserForEvent(UbuduEvent event)
+
+which will happen only after calling the
+
+    UbuduAreaDelegateNotifyUserForEventCallback callback#shouldNotifyUser(boolean shouldNotify)
+
+callback method.
