@@ -3,11 +3,11 @@
 ### Introduction
 Below there is a comparison between regular notifications, that have been used in Android so far, and new Rich Notifications available in Android Ubudu Contextual Interactions SDK from version 2.4.0.
 
-<img src="https://github.com/Ubudu/Android-SDK/blob/master/wiki_images/regular_notif.png" alt="Drawing" width="200"/> <img src="https://github.com/Ubudu/Android-SDK/blob/master/wiki_images/rich_notif2.png" alt="Drawing" width="200"/>
+<img src="https://github.com/Ubudu/Android-SDK/blob/master/wiki_images/regular_notif.png" alt="Drawing" width="250"/> <img src="https://github.com/Ubudu/Android-SDK/blob/master/wiki_images/rich_notif2.png" alt="Drawing" width="250"/>
 
 Moreover the new rich notifications use Android priority feature that allows them to pop up from the top of the screen to draw user attention. After few seconds the notification dissappear automatically and is availble in the status bar.
 
-<img src="https://github.com/Ubudu/Android-SDK/blob/master/wiki_images/rich_notif1.png" alt="Drawing" width="200"/>
+<img src="https://github.com/Ubudu/Android-SDK/blob/master/wiki_images/rich_notif1.png" alt="Drawing" width="250"/>
 
 ### Configuring contextual interaction rule for rich notification
 Rich notification is configured using the contextual interaction rule's payload which is editable under the `Actions` tab in the `Triggering rules & actions` section of the beacon/geofence configuration. 
