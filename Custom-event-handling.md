@@ -1,4 +1,4 @@
-It is possible for the developer to implement a custom event handling. One might want to perform some custom actions before performing the event's actions to the user like displaying web page, opening deep link or samsung wallet. Developer might also want to maybe pop some custom dialog to ask user for permission to perform action. There is a solution for such need in the `Ubudu SDK`. 
+It is possible for the developer to implement a custom event handling. One might want to perform some custom actions before performing the event's actions to the user like displaying web page, opening deep link or Samsung wallet. Developer might also want to maybe pop some custom dialog to ask user for permission to perform action. There is a solution for such need in the `Ubudu SDK`. 
 
 To turn on custom event handling the following methods can to be called:
 
@@ -12,9 +12,9 @@ This will block automatic SDK notifications like status bar notifications when a
 
 Then when any event is triggered first the `boolean shouldNotifyUserForEvent(UbuduEvent event)` method is called on the delegate object. In this method the developer must decide whether to allow notifying the user about event by returning `true` or block it by returning `false`. Returning `false` will cancel processing of the event.
 
-When `true` is returned then SDK will call `void notifyUserForEvent(UbuduEvent event)` in which developer should notify user for event in his/her own custom way. The application may react however it wants to this event.  If the normal processing is wanted, it can call one of the UbuduSDK methods:
+When `true` is returned then SDK will call `void notifyUserForEvent(UbuduEvent event)` in which developer should notify user for event in his/her own custom way. The application may react however it wants to this event.  If the normal processing is desired, one of the following UbuduSDK methods can be called:
 
-```java
+```
   /**
    * displayWebPage: will start an activity to fetch the web page display it.
    * openSamsungWallet: will forward the samsungWalletURL to the Samsung
@@ -31,17 +31,19 @@ When `true` is returned then SDK will call `void notifyUserForEvent(UbuduEvent e
   public void openSamsungWallet(String samsungWalletURL);
 ```
 
-When event actions should be eventually performed one of the following methods has to be to called:
+If after some custom processing the developer wants the application to perform default actions defined in the Ubudu Manager website, the SDK can do it in the default way. The following method can be called to do it:
 
-	com.ubudu.sdk.UbuduAreaManager#executeDefaultActionsForEvent(UbuduEvent event)
-	
-or
-	
-	com.ubudu.sdk.UbuduAreaManager#defaultActionsCustomExecutedForEvent(UbuduEvent event)
-	
-The first method will immediately execute the actions (e.g. pop the default WebView with the web page pointed by the web url of the event's rule) and post proper statistic log to the back office (manager platform). The second method will not execute actions but just post proper statistics logs assuming presenting the actions to the user were handled on the app's side.
+    mBeaconManager.executeDefaultActionsForEvent(event);    // event is an UbuduEvent
 
-If there is a need to delay notifying to the user about event (e.g. wait for the user to accept the action etc) then an extended delegate interface must be implemented:
+This method immediately executes the actions (e.g. pop default WebView with the web page pointed by the web url of the event's rule) and post proper analytic logs to the Ubudu Manager server (`notify_user` and `open_notif`). After calling this the rule handling is over.
+
+On the other hand, if the developer does not want to execute default actions but does everything in a custom way, the following method call should be called if the app's custom logic results in user opening/reading/consuming the event's content. This is mandatory to keep Ubudu application's analytics consistent:
+
+    mBeaconManager.defaultActionsCustomExecutedForEvent(event);    // event is an UbuduEvent
+	
+This method posts `open_notif` type of analytic log meaning that the notification has been really opened by the user.
+
+If there is a need to delay notifying the user about an event (e.g. wait for the user to accept the action etc.) then an extended delegate interface must be implemented:
 
 	com.ududu.sdk.UbuduDelayedCustomEventHandlingAreaDelegate extends UbuduAreaDelegate
 	
