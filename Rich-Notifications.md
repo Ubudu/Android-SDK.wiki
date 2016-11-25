@@ -34,7 +34,7 @@ The payload for rich notification is the following:
 
 `"bigIconUrl"` field should contain URL to the image to be displayed in the notification. When the rule is triggered the mobile SDK will try to fetch the image using the given URL and put it into notification. If the image could not be downloaded (e.g. because of no network connection) then notification will be built and displayed without the image.
 
-`"androidNotificationActions"` field defines custom actions for the notification. Upon clicking on the action button under the notification the following delegate method is called on the app's side:
+`"androidNotificationActions"` field defines custom actions for the notification. You can define as many actions you want but in most cases Android will probably display only up to 3 buttons. Upon clicking on the action button under the notification the following delegate method is called on the app's side:
 
 ```
 /**
