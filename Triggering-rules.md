@@ -14,7 +14,7 @@ If the mobile app returns true in the `shouldNotifyUserForEvent` implementation 
 
             mBeaconManager.setEnableAutomaticUserNotificationSending(true);
 
-then the following delegate method is called:
+then the following delegate method is called (note that `true` is also a default setting for this flag so, if automatic rules handling is needed, calling this method is redundant):
 
 ```
 /**
