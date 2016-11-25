@@ -33,11 +33,11 @@ When `true` is returned then SDK will call `void notifyUserForEvent(UbuduEvent e
 
 When event actions should be eventually performed one of the following methods has to be to called:
 
-	com.ubudu.sdk.UbuduAreaManager#executeActionsForEvent(UbuduEvent event)
+	com.ubudu.sdk.UbuduAreaManager#executeDefaultActionsForEvent(UbuduEvent event)
 	
 or
 	
-	com.ubudu.sdk.UbuduAreaManager#actionsCustomExecutedForEvent(UbuduEvent event)
+	com.ubudu.sdk.UbuduAreaManager#defaultActionsCustomExecutedForEvent(UbuduEvent event)
 	
 The first method will immediately execute the actions (e.g. pop the default WebView with the web page pointed by the web url of the event's rule) and post proper statistic log to the back office (manager platform). The second method will not execute actions but just post proper statistics logs assuming presenting the actions to the user were handled on the app's side.
 
