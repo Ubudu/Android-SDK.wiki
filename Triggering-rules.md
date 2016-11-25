@@ -19,7 +19,7 @@ then the following delegate method is called (note that `true` is also a default
 ```
 /**
  * This message is sent to the delegate when the rule proximity conditions are
- * all fulfilled.
+ * all fulfilled, shouldNotifyUserForEvent returned true and automatica user notification sending is set to `true`.
  */
  public void ruleFiredForEvent(UbuduEvent event);
 ```
