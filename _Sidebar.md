@@ -14,7 +14,7 @@
 * [Rich notifications][richnotifications]
 
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/Ubudu/Android-SDK/wiki/Home
 [installing]: https://github.com/Ubudu/Android-SDK/wiki/Installing
 [gettingcoresdkobjectsinstances]: https://github.com/Ubudu/Android-SDK/wiki/Getting-core-SDK-objects-instances
 [usersettings]: https://github.com/Ubudu/Android-SDK/wiki/User-settings
