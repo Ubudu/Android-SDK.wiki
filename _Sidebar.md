@@ -1,4 +1,3 @@
-#### Introduction
 * [Home][home]
 
 #### Basics
