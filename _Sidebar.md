@@ -1,4 +1,5 @@
-* [Home][home]
+#### Introduction
+* [Introduction][home]
 
 #### Basics
 * [Installing][installing]
