@@ -18,7 +18,7 @@ Your first need to specify the dependency on the Ubudu SDK:
 
 ```
     dependencies {
-        compile('com.ubudu.sdk:ubudu-sdk:2.4.0@aar') {
+        compile('com.ubudu.sdk:ubudu-sdk:2.4.1@aar') {
             transitive = true
         }
         // …
