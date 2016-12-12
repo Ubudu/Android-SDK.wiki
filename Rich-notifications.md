@@ -1,5 +1,3 @@
-## Rich Notifications for Android
-
 ### Introduction
 Below there is a comparison between regular notifications, that have been used in Android so far, and new Rich Notifications available in Android Ubudu Contextual Interactions SDK from version 2.4.0.
 
