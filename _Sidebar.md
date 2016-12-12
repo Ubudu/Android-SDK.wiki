@@ -23,4 +23,4 @@
 [customeventhandling]: https://github.com/Ubudu/Android-SDK/wiki/Custom-event-handling
 [customscanningperiods]: https://github.com/Ubudu/Android-SDK/wiki/Custom-monitoring-ranging-scan-and-between-scan-periods
 [richnotifications]: https://github.com/Ubudu/Android-SDK/wiki/Rich-Notifications
-[regionsfetching]: https://github.com/Ubudu/Android-SDK/wiki/Custom-Regions-Fetching
+[regionsfetching]: https://github.com/Ubudu/Android-SDK/wiki/Custom-regions-fetching
