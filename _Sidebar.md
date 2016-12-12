@@ -9,8 +9,9 @@
 
 #### Advanced features
 * [Custom event handling][customeventhandling]
-* [Customizing BLE scanning periods][customscanningperiods]
+* [Custom BLE scanning periods][customscanningperiods]
 * [Rich notifications][richnotifications]
+* [Custom regions fetching][regionsfetching]
 
 
 [home]: https://github.com/Ubudu/Android-SDK/wiki/Home
@@ -22,3 +23,4 @@
 [customeventhandling]: https://github.com/Ubudu/Android-SDK/wiki/Custom-event-handling
 [customscanningperiods]: https://github.com/Ubudu/Android-SDK/wiki/Custom-monitoring-ranging-scan-and-between-scan-periods
 [richnotifications]: https://github.com/Ubudu/Android-SDK/wiki/Rich-Notifications
+[regionsfetching]: https://github.com/Ubudu/Android-SDK/wiki/Custom-Regions-Fetching
