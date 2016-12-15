@@ -69,7 +69,7 @@ which will happen only after calling the
 
 callback method.
 
-### Handling the event when app is killed
+### Handling the event after app is killed or device is rebooted
 
 By default, the `UbuduService` is automatically restarted after 30 seconds from the moment in which the app has been killed by the user or by the system. It also starts after reboot. The `UbuduService` auto restart can be blocked by calling `setAutomaticServiceRestart(false)` on the `UbuduBeaconManager` or `UbuduGeofenceManager` instance.
 
