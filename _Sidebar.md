@@ -9,6 +9,7 @@
 
 #### Advanced features
 * [Custom event handling][customeventhandling]
+* [Custom event handling after the app was killed or device rebooted][customeventhandlingafterappwaskilledordevicerebooted]
 * [Custom BLE scanning periods][customscanningperiods]
 * [Rich notifications][richnotifications]
 * [Custom regions fetching][regionsfetching]
@@ -24,3 +25,4 @@
 [customscanningperiods]: https://github.com/Ubudu/Android-SDK/wiki/Custom-monitoring-ranging-scan-and-between-scan-periods
 [richnotifications]: https://github.com/Ubudu/Android-SDK/wiki/Rich-Notifications
 [regionsfetching]: https://github.com/Ubudu/Android-SDK/wiki/Custom-regions-fetching
+[customeventhandlingafterappwaskilledordevicerebooted]: https://github.com/Ubudu/Android-SDK/wiki/Custom-handling-the-event-after-app-was-killed-or-device-rebooted
