@@ -2,13 +2,11 @@ The application may implement a delegate object to intercept the processing and 
 
 There is one delegate interface:
 
-    UbuduAreaDelegate             UbuduAreaManager
+    com.ubudu.sdk.UbuduAreaDelegate
 
-An `UbuduAreaDelegate` can be configured with the
+It can be configured with the `setAreaDelegate` method of `com.ubudu.sdk.UbuduAreaManager` class (which is an abstract class extended by both `UbuduBeaconManager` and `UbuduGeofenceManager`).
 
-    com.ubudu.sdk.UbuduAreaManager#setAreaDelegate
-
-method, for all the managers. Then this delegate will receive generic `com.ubudu.sdk.UbuduArea` classes which can be casted to `UbuduBeaconRegion` or `UbuduGeofence`.
+The delegate will receive generic `com.ubudu.sdk.UbuduArea` objects which can be casted to `UbuduBeaconRegion` or `UbuduGeofence` for access to specific methods for doing some custom processing.
 
 ### Operation modes
 
