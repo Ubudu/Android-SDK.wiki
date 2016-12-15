@@ -35,14 +35,14 @@ The payload for rich notification is the following:
 `"androidNotificationActions"` array contains action objects visible as buttons in the rich notification. You can define as many actions you want but in most cases Android will probably display only up to 3 buttons. Upon clicking on the action button under the notification the following delegate method is called on the app's side:
 
 ```
-    /**
-     *
-     * Called when a custom action button is clicked on the status bar notification
-     *
-     * @param event contextual event
-     * @param actionIdentifier identifier of the custom action defined for this rule
-     */
-    void notificationCustomActionCalled(UbuduEvent event, String actionIdentifier);
+/**
+ *
+ * Called when a custom action button is clicked on the status bar notification
+ *
+ * @param event contextual event
+ * @param actionIdentifier identifier of the custom action defined for this rule
+ */
+void notificationCustomActionCalled(UbuduEvent event, String actionIdentifier);
 ```
 
 Developer can distinguish actions using `actionIdentifier` variable. `event` object allows to check all necessary details related to the triggered interaction.
@@ -51,11 +51,11 @@ Developer can distinguish actions using `actionIdentifier` variable. `event` obj
 When the app gets killed by the user or system the unused background notifications remain in the Android status bar and keep being available for user to interact. To be able to handle the notification custom action in such case the app must register a broadcast receiver in its manifest file. Here is an example:
 
 ```
-    <receiver android:name=".util.UbuduServiceRestartedWithEventReceiver" >
-        <intent-filter>
-            <action android:name="com.ubudu.sdk.service.UbuduService.action.ACTION_SERVICE_RESTARTED_WITH_EVENT" />
-        </intent-filter>
-    </receiver>
+<receiver android:name=".util.UbuduServiceRestartedWithEventReceiver" >
+    <intent-filter>
+        <action android:name="com.ubudu.sdk.service.UbuduService.action.ACTION_SERVICE_RESTARTED_WITH_EVENT" />
+    </intent-filter>
+</receiver>
 ```
 
 An example of very basic implementation of the `.util.UbuduServiceRestartedWithEventReceiver` class can be as follows:
