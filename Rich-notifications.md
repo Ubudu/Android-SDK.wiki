@@ -76,7 +76,7 @@ public class UbuduServiceRestartedWithEventReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
         // get UbuduSDK shared instance
-        UbuduSDK mSDK = UbuduSDK.getSharedInstance(mContext);
+        UbuduSDK mSDK = UbuduSDK.getSharedInstance(context);
         // get UbuduBeaconManager instance
         UbuduBeaconManager mBeaconManager = mSDK.getBeaconManager();
         // create new UbuduAreaDelegate implementation instance
