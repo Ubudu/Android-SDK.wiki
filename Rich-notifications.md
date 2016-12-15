@@ -77,7 +77,7 @@ public class UbuduServiceRestartedWithEventReceiver extends BroadcastReceiver {
     public void onReceive(Context context, Intent intent) {
         // get UbuduSDK shared instance
         UbuduSDK mSDK = UbuduSDK.getSharedInstance(context);
-        // get UbuduBeaconManager instance
+        // get UbuduBeaconManager or UbuduGeofenceManager instance. Depends on what is needed. It can be both if the app works with beacons and geofences at the same time.
         UbuduBeaconManager mBeaconManager = mSDK.getBeaconManager();
         // create new UbuduAreaDelegate implementation instance
         MyAreaDelegateImplementation mAreaDelegate = new MyAreaDelegateImplementation();
