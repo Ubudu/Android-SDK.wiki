@@ -67,7 +67,9 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
+import com.ubudu.sdk.UbuduBeaconManager;
 import com.ubudu.sdk.UbuduEvent;
+import com.ubudu.sdk.UbuduSDK;
 
 public class UbuduServiceRestartedWithEventReceiver extends BroadcastReceiver {
 
