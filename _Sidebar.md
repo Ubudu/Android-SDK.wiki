@@ -12,6 +12,7 @@
 * [Custom event handling after the app was killed or device rebooted][customeventhandlingafterappwaskilledordevicerebooted]
 * [Custom BLE scanning periods][customscanningperiods]
 * [Rich notifications][richnotifications]
+* [Handling rich notification custom actions after the app was killed][richnotificationsactionsafterkill]
 * [Custom regions fetching][regionsfetching]
 
 
@@ -24,5 +25,6 @@
 [customeventhandling]: https://github.com/Ubudu/Android-SDK/wiki/Custom-event-handling
 [customscanningperiods]: https://github.com/Ubudu/Android-SDK/wiki/Custom-monitoring-ranging-scan-and-between-scan-periods
 [richnotifications]: https://github.com/Ubudu/Android-SDK/wiki/Rich-Notifications
+[richnotificationsactionsafterkill]: https://github.com/Ubudu/Android-SDK/wiki/Handling-rich-notification-custom-action-after-the-app-has-been-killed
 [regionsfetching]: https://github.com/Ubudu/Android-SDK/wiki/Custom-regions-fetching
 [customeventhandlingafterappwaskilledordevicerebooted]: https://github.com/Ubudu/Android-SDK/wiki/Custom-handling-the-event-after-app-was-killed-or-device-rebooted
