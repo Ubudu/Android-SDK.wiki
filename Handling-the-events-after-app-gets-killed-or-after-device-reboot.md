@@ -1,4 +1,4 @@
-By default, the `UbuduService` is automatically restarted after 30 seconds from the moment in which the app has been killed by the user or by the system. It also starts after reboot. The `UbuduService` auto restart can be blocked by calling `setAutomaticServiceRestart(false)` on the `UbuduBeaconManager` or `UbuduGeofenceManager` instance.
+By default, the `UbuduService` is automatically restarted after 30 seconds from the moment in which the app has been killed by the user or by the system. It also starts after reboot. The `UbuduService` auto restart can be blocked by calling `setAutomaticRestart(false)` on the `UbuduBeaconManager` or `UbuduGeofenceManager` instance.
 
 Restart delay can be customized by using `setRestartDelay(int delayMillis)` method available on the `com.ubudu.sdk.UbuduSDK` object.
 
