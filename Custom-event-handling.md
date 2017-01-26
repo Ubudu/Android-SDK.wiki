@@ -10,28 +10,19 @@ or
 
 This will block automatic SDK notifications like status bar notifications when app is in the background or performing the action immediately when the app is in the foreground.
 
-Then when any event is triggered first the `boolean shouldNotifyUserForEvent(UbuduEvent event)` method is called on the delegate object. In this method the developer must decide whether to allow notifying the user about event by returning `true` or block it by returning `false`. Returning `false` will cancel processing of the event.
+Then when any event is triggered first the 
 
-When `true` is returned then SDK will call `void notifyUserForEvent(UbuduEvent event)` in which developer should notify user for event in his/her own custom way. The application may react however it wants to this event.  If the normal processing is desired, one of the following UbuduSDK methods can be called:
+    boolean shouldNotifyUserForEvent(UbuduEvent event)
 
-```
-  /**
-   * displayWebPage: will start an activity to fetch the web page display it.
-   * openSamsungWallet: will forward the samsungWalletURL to the Samsung
-   * Wallet application (if available).
-   * 
-   * When a manager of the UbuduSDK has
-   * automaticUserNotificationSendingIsEnabled set to true, and the
-   * application is active, then the manager calls directly those
-   * methods instead of sending user notifications.
-   */
-  public void displayWebPage(URL webPageURL);
-  public void displayWebPage(String webPageURL);
-  public void openSamsungWallet(java.net.URL samsungWalletURL);
-  public void openSamsungWallet(String samsungWalletURL);
-```
+delegate's method is called. In this method the developer must decide whether to allow notifying the user about event by returning `true` or block it by returning `false`. Returning `false` will cancel processing of the event.
 
-If after some custom processing the developer wants the application to perform default actions defined in the Ubudu Manager website, the SDK can do it in the default way. The following method can be called to do it:
+When `true` is returned then SDK will call
+
+    void notifyUserForEvent(UbuduEvent event)
+
+in which developer should notify user for event in a custom way.
+
+If after some custom processing the developer wants to perform default actions defined in the Ubudu Manager website, the following method can be called to do it:
 
     mBeaconManager.executeDefaultActionsForEvent(event);    // event is an UbuduEvent
 
