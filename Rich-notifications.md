@@ -42,7 +42,7 @@ The payload for rich notification is the following:
  * @param event contextual event
  * @param actionIdentifier identifier of the custom action defined for this rule
  */
-void notificationCustomActionCalled(UbuduEvent event, String actionIdentifier);
+void notificationActionTriggeredForEvent(UbuduEvent event, String actionIdentifier);
 ```
 
 Developer can distinguish actions using `actionIdentifier` variable. `event` object allows to check all necessary details related to the triggered interaction.
