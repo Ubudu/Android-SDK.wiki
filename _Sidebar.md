@@ -2,7 +2,7 @@
 
 #### Basics
 * [Installing][installing]
-* [Getting core SDK objects instances][gettingcoresdkobjectsinstances]
+* [Getting core SDK objects instances][gettingcoresdkobjectinstances]
 * [User settings][usersettings]
 * [Delegate implementation][delegateimplementation]
 * [Triggering rules][triggeringrules]
@@ -18,7 +18,7 @@
 
 [home]: https://github.com/Ubudu/Android-SDK/wiki/Home
 [installing]: https://github.com/Ubudu/Android-SDK/wiki/Installing
-[gettingcoresdkobjectsinstances]: https://github.com/Ubudu/Android-SDK/wiki/Getting-core-SDK-objects-instances
+[gettingcoresdkobjectinstances]: https://github.com/Ubudu/Android-SDK/wiki/Getting-core-SDK-object-instances
 [usersettings]: https://github.com/Ubudu/Android-SDK/wiki/User-settings
 [delegateimplementation]: https://github.com/Ubudu/Android-SDK/wiki/Delegate-implementation
 [triggeringrules]: https://github.com/Ubudu/Android-SDK/wiki/Triggering-rules
