@@ -1,4 +1,4 @@
-# Android Contextual Interactions SDK - v2.7.2
+# Android Contextual Interactions SDK - v2.7.3
 
 For information on pricing, features, examples and our fantastic
 iBeacon compatible beacons please check our web-site
