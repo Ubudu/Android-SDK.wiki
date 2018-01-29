@@ -30,7 +30,7 @@ This method immediately executes the actions (e.g. pop default WebView with the 
 
 On the other hand, if the developer does not want to execute default actions but does everything in a custom way, the following method call should be called if the app's custom logic results in user opening/reading/consuming the event's content. This is mandatory to keep Ubudu application's analytics consistent:
 
-    mBeaconManager.defaultActionsCustomExecutedForEvent(event);    // event is an UbuduEvent
+    mBeaconManager.defaultActionsExecutedForEvent(event);    // event is an UbuduEvent
 	
 This method posts `open_notif` type of analytic log meaning that the notification has been really opened by the user.
 
