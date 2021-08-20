@@ -14,7 +14,7 @@
 * [Rich notifications][richnotifications]
 * [Handling rich notification custom actions after the app was killed][richnotificationsactionsafterkill]
 * [Custom regions fetching][regionsfetching]
-* [Background operation][backgroundoperation]
+* [Detecting BLE beacons in the background][backgroundoperation]
 
 
 [home]: https://github.com/Ubudu/Android-SDK/wiki/Home
