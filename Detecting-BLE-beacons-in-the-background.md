@@ -1,4 +1,14 @@
 On latest Android versions background operation of services and background access to location permission is restricted.
+
+First of all the application needs two additional permissions in the manifest:
+
+```
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+<uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+```
+
+Note that the app must ask the user to grant `ACCESS_BACKGROUND_LOCATION` permission. It is not required for the `FOREGROUND_SERVICE` permission.
+
 To have the SDK be able to scan beacons in the background the following call must be made before calling `mBeaconManager.start()`.
 
 ```
