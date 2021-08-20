@@ -29,4 +29,4 @@
 [richnotificationsactionsafterkill]: https://github.com/Ubudu/Android-SDK/wiki/Handling-rich-notification-custom-actions-after-the-app-was-killed
 [regionsfetching]: https://github.com/Ubudu/Android-SDK/wiki/Custom-regions-fetching
 [handlingtheeventsafterappgetskilledorafterdevicereboot]: https://github.com/Ubudu/Android-SDK/wiki/Handling-the-events-after-app-gets-killed-or-after-device-reboot
-[backgroundoperation]: https://github.com/Ubudu/Android-SDK/wiki/background-operation
+[backgroundoperation]: https://github.com/Ubudu/Android-SDK/wiki/Detecting-BLE-beacons-in-the-background
