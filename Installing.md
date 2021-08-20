@@ -10,7 +10,7 @@ Your first need to specify the dependency on the Ubudu SDK:
 ```
     repositories {
         mavenCentral()
-        maven { url 'http://nexus.ubudu.com:8081/nexus/content/groups/public/' }
+        maven { url 'https://nexus.ubudu.com/repository/maven-releases/' }
     }
 ```
 
@@ -18,16 +18,12 @@ Your first need to specify the dependency on the Ubudu SDK:
 
 ```
     dependencies {
-        compile('com.ubudu.sdk:ubudu-sdk:2.8.0@aar') {
+        compile('com.ubudu.sdk:ubudu-sdk:2.8.2@aar') {
             transitive = true
         }
         // …
     }
 ```
-
-  You may browse the
-  [Ubudu Nexus Repository](http://nexus.ubudu.com:8081/nexus/content/groups/public//com/ubudu/sdk/ubudu-sdk/)
-  to see the most recent version available.
   
 3) That's it. Click on the "Sync Project with Gradle Files" button, and select "Rebuild Project" in the Build menu, and it should download the Ubudu SDK and its dependencies, and compile them with your application.
 
